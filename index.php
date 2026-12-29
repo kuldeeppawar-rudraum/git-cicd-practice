@@ -1,3 +1,3 @@
 <?php
-$title = "Version 2";
+$title = "Title A";
 echo $title;
