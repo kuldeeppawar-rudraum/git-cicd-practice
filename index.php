@@ -1,3 +1,3 @@
 <?php
-$title = "Galti 2";
+$title = "Version 2";
 echo $title;
